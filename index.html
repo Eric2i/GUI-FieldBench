@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GUI-FieldBench: field-testing local GUI agents on real iPhones and iPads</title>
+<meta name="description" content="A benchmark where small local vision models operate real iPhones and iPads: they see through AirPlay mirroring and act through an ESP32-S3 USB HID bridge. No simulator, no jailbreak, no cloud API.">
+<meta property="og:title" content="GUI-FieldBench">
+<meta property="og:description" content="Field-testing local GUI agents on real iPhones and iPads. No simulator, no jailbreak, no cloud API.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f5f5f7'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23ff6020' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>GUI-FieldBench</a>
+  <nav class="top-nav" aria-label="Sections">
+    <a href="#different">What's different</a>
+    <a href="#replays">Replays</a>
+    <a href="#results">Results</a>
+    <a href="#tasks">Tasks</a>
+  </nav>
+  <a class="gh" href="https://github.com/Eric2i/GUI-FieldBench">GitHub</a>
+</header>
+
+<main id="top">
+
+<!-- Hero: the claim, then the rig itself, rendered at true scale. site.js plays a recorded run on the rendered phone
+     (assets/frames/hero-phone.webp is the phone's glass and frame, cut from a second render of the same scene) and
+     writes the model's current step and the serial command under the computer and the board. Without JavaScript the
+     still picture and the text below it stay as they are. -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">v0.1 · 48 tasks · stock iOS apps</p>
+    <h1>Field-testing <span class="hl">local GUI agents</span> on <em>real</em> iPhones<sup>*</sup></h1>
+    <p class="lede">An open-weight VLM controls your iPhone locally.</p>
+    <ul class="pills">
+      <li>No simulator</li>
+      <li>No jailbreak</li>
+      <li>No cloud API</li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/Eric2i/GUI-FieldBench">Get the tasks on GitHub</a>
+      <a class="btn" href="#replays">Watch the replays</a>
+    </div>
+    <p class="footnote">* Supports all iOS and iPadOS devices. Tested on iPhone 17 Pro and iPad Air (M4).</p>
+  </div>
+
+</section>
+
+<figure class="rig" id="rig">
+  <div class="rig-pic" id="rig-pic">
+    <img class="rig-still" src="assets/rig.png" width="3520" height="1840" alt="The rig: a local computer that runs the vision model, connected by a USB-C cable (serial) to an ESP32-S3 board acting as a mouse and keyboard emulator, which is connected by a second USB-C cable (USB HID) to a real iPhone running a native iOS app">
+  </div>
+  <figcaption class="rig-live">
+    <p class="rl rl-host"><span class="rl-who">Local Computer</span><span class="rl-sub">MAI-Gym-9B · Q8 GGUF · llama.cpp</span><span class="rl-out mono" id="rig-out">reading the screen</span></p>
+    <p class="rl rl-board"><span class="rl-who">ESP32-S3</span><span class="rl-sub">serial</span><span class="rl-out mono" id="rig-serial">abs x y · click</span></p>
+    <p class="rl rl-phone"><span class="rl-who">Real iPhone</span><span class="rl-sub">AirPlay · pixels only</span><span class="rl-out">USB HID · pointer + keys</span></p>
+  </figcaption>
+</figure>
+
+<!-- At a glance: how many tasks, in which apps. The icons are cut from the benchmark's own screenshots. -->
+<ul class="facts" aria-label="Benchmark at a glance">
+  <li><p><b>48</b>tasks</p></li>
+  <li>
+    <p><b>12</b>native iOS apps</p>
+    <div class="app-icons">
+      <img src="assets/apps/settings.png" alt="Settings" title="Settings" width="44" height="44">
+      <img src="assets/apps/clock.png" alt="Clock" title="Clock" width="44" height="44">
+      <img src="assets/apps/calculator.png" alt="Calculator" title="Calculator" width="44" height="44">
+      <img src="assets/apps/weather.png" alt="Weather" title="Weather" width="44" height="44">
+      <img src="assets/apps/calendar.png" alt="Calendar" title="Calendar" width="44" height="44">
+      <img src="assets/apps/notes.png" alt="Notes" title="Notes" width="44" height="44">
+      <img src="assets/apps/reminders.png" alt="Reminders" title="Reminders" width="44" height="44">
+      <img src="assets/apps/safari.png" alt="Safari" title="Safari" width="44" height="44">
+      <img src="assets/apps/maps.png" alt="Maps" title="Maps" width="44" height="44">
+      <img src="assets/apps/files.png" alt="Files" title="Files" width="44" height="44">
+      <img src="assets/apps/stocks.png" alt="Stocks" title="Stocks" width="44" height="44">
+      <img src="assets/apps/translate.png" alt="Translate" title="Translate" width="44" height="44">
+    </div>
+  </li>
+</ul>
+
+<!-- What is different from a simulator benchmark: three contrasts, a few words each. -->
+<section class="sec" id="different">
+  <h2>Not another simulator benchmark</h2>
+  <div class="diffs">
+    <article>
+      <svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="4.5"/><path d="M14 7.5h4"/></svg>
+      <p class="was"><s>Simulator, rebuilt apps</s></p>
+      <h3>Real devices</h3>
+      <p class="now">iPhone 17 Pro · iPad Air (M4) · Apple's own apps, live data</p>
+    </article>
+    <article>
+      <svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4v20l5.5-5 3.5 8 3-1.4-3.4-7.6H25z"/></svg>
+      <p class="was"><s>UI tree, debug bridge, developer mode</s></p>
+      <h3>Pixels in, HID out</h3>
+      <p class="now">AirPlay mirror → ESP32-S3 → USB HID · nothing installed</p>
+    </article>
+    <article>
+      <svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="9" width="14" height="14" rx="2.5"/><path d="M13 5v4M19 5v4M13 23v4M19 23v4M5 13h4M5 19h4M23 13h4M23 19h4"/></svg>
+      <p class="was"><s>Hosted frontier models</s></p>
+      <h3>Local small models</h3>
+      <p class="now">serve open-weights VLM on a single GPU</p>
+    </article>
+  </div>
+</section>
+
+<!-- Replays -->
+<section class="sec" id="replays">
+  <h2>Replays from real runs</h2>
+  <p class="sec-lede">Each frame is what the model saw at that step; the ring is where the ESP32 clicked. Personal widgets and badges are pixelated, nothing else is touched up.</p>
+  <div class="tabs" id="replay-tabs" role="tablist" aria-label="Replays"></div>
+  <div class="player" id="player">
+    <!-- The device is a render (assets/frames/*.webp: the stage, the silver frame, and a see-through display);
+         site.js lays the screenshots under it with the renderer's own screen mapping. One device at a time,
+         each picture at its own scale, so the label states the size. -->
+    <div class="player-stage" id="player-stage">
+      <p class="stage-label" id="p-device"><b>iPhone</b> <span>6.3-inch</span></p>
+      <div class="screen" id="player-screen"></div>
+      <img class="frame-pic" id="player-frame" src="assets/frames/iphone-17-pro.webp" width="960" height="1240" alt="">
+    </div>
+    <div class="player-panel">
+      <p class="task-meta mono" id="p-meta"></p>
+      <blockquote class="task-text" id="p-instruction"></blockquote>
+      <p class="chips" id="p-chips"></p>
+      <ol class="steps" id="p-steps" aria-label="Steps"></ol>
+      <p class="wire-line mono" id="p-serial" aria-live="off"></p>
+      <div class="outcome" id="p-outcome" hidden>
+        <p class="verdict" id="p-verdict"></p>
+        <p class="answer" id="p-answer"></p>
+      </div>
+      <p class="note" id="p-note"></p>
+      <div class="controls">
+        <button type="button" id="p-prev" aria-label="Previous step">‹</button>
+        <button type="button" id="p-play" aria-label="Pause">❚❚</button>
+        <button type="button" id="p-next" aria-label="Next step">›</button>
+        <div class="ticks" id="p-ticks" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Results: the displays carry the story; the full table and the run notes are one click away. -->
+<section class="sec" id="results">
+  <h2>Results</h2>
+  <p class="sec-lede">One trial per task. A pass needs every success condition to hold and the model to stop by itself.</p>
+
+  <!-- One tile per run, as in the README: the share of tasks passed, then the share at each level. -->
+  <p class="level-key"><span>Pass rate by level:</span> <span><code>L1</code> one screen</span> <span><code>L2</code> multi-step</span> <span><code>L3</code> cross-app or constrained</span></p>
+  <div class="tiles" id="tiles"></div>
+
+  <div class="chart-card">
+    <div class="chart-head">
+      <h3>Why runs failed</h3>
+      <p class="chart-sub">Failed tasks by primary reason. MAI-Gym-9B stalls; GUI-Owl-1.5-8B arrives but does not finish.</p>
+    </div>
+    <div class="reasons" id="reasons"></div>
+  </div>
+
+  <details class="numbers">
+    <summary>All numbers</summary>
+    <div class="table-wrap"><table class="rtable" id="rtable"></table></div>
+    <p class="fine">The two iPad runs share one device and one task list. On the iPhone, the three cross-app tasks ran against unquantized weights on a rented RTX 4090; everything else used Q8 GGUF locally. Three iPad Clock tasks are unscored. Judged from the screenshots by an operator model (Claude).</p>
+  </details>
+
+  <h3 class="sub">Real devices fail in real ways</h3>
+  <ul class="notes">
+    <li><b>Autocorrect</b><code>bench → Bench</code></li>
+    <li><b>Pinyin keyboard</b><code>esp32 datasheet → esp32datasheet</code></li>
+    <li><b>AssistiveTouch</b><code>covers the − key</code></li>
+    <li><b>Wheel picker</b><code>same drag: 1 notch or 6</code></li>
+    <li><b>Permission prompt</b><code>not in the mirror</code></li>
+  </ul>
+</section>
+
+<!-- Tasks -->
+<section class="sec" id="tasks">
+  <h2>Benchmark Tasks</h2>
+  <p class="sec-lede">Written for a phone in daily use: no task opens Messages, Mail, Photos or Wallet, nothing is sent or bought, and every write is undone by the task's reset. Open a row for its success conditions.</p>
+  <div class="filters" id="filters">
+    <div class="seg" role="group" aria-label="Device" id="f-device">
+      <button type="button" data-v="iphone" aria-pressed="true">iPhone</button>
+      <button type="button" data-v="ipad" aria-pressed="false">iPad</button>
+    </div>
+    <label class="field">Level
+      <select id="f-level"><option value="">All</option><option>L1</option><option>L2</option><option>L3</option></select></label>
+    <label class="field">App
+      <select id="f-app"><option value="">All</option></select></label>
+    <label class="field grow">Search
+      <input id="f-q" type="search" placeholder="alarm, wifi, dark…" autocomplete="off"></label>
+    <p class="count mono" id="f-count"></p>
+  </div>
+  <div class="tlist" id="tlist"></div>
+</section>
+
+<section class="next">
+  <p>Updated continuously, with more third-party apps coming soon.</p>
+  <a class="btn" href="https://github.com/Eric2i/GUI-FieldBench">Follow on GitHub</a>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p><b>GUI-FieldBench</b> · <a href="https://github.com/Eric2i/GUI-FieldBench">github.com/Eric2i/GUI-FieldBench</a></p>
+  <p class="fine">Related work: <a href="https://arxiv.org/abs/2602.00492">HIDAgent</a> introduced HID emulation as a way for UI agents to operate devices; <a href="https://iosworld.io/">iOSWorld</a> evaluates long-horizon tasks in an iOS simulator. Screens on this page come from the benchmark's own runs.</p>
+</footer>
+
+<div class="tip" id="tip" role="status" hidden></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/replays.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>

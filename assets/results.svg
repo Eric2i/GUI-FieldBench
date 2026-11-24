@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" role="img" aria-labelledby="t">
+  <title id="t">Share of tasks passed. MAI-Gym-9B on iPhone 17 Pro: 85% (L1 100%, L2 85%, L3 75%). MAI-Gym-9B on iPad Air 13-inch (M4): 76% (L1 78%, L2 79%, L3 67%). GUI-Owl-1.5-8B on iPad Air 13-inch (M4): 13% (L1 11%, L2 21%, L3 0%).</title>
+  <!-- Generated from results/results.csv; rates are passed / scored tasks. Colours are the project page's tokens, validated against the tile surface (#f5f5f7). The tiles are opaque, so they read the same on a white or a dark page. -->
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .tile { fill: #f5f5f7; }
+    .model { font-size: 15px; font-weight: 600; fill: #1d1d1f; }
+    .device { font-size: 13px; fill: #6e6e73; }
+    .value { font-size: 54px; font-weight: 700; fill: #1d1d1f; letter-spacing: -2px; }
+    .cap { font-size: 12px; fill: #86868b; }
+    .lv, .pct { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 11.5px; }
+    .lv { fill: #6e6e73; }
+    .pct { fill: #6e6e73; text-anchor: end; }
+    .track { fill: #e3e3e8; }
+  </style>
+  <g transform="translate(0 0)">
+    <rect class="tile" width="280" height="236" rx="20"/>
+    <circle cx="29" cy="33" r="4.5" fill="#2a78d6"/>
+    <text class="model" x="42" y="38">MAI-Gym-9B</text>
+    <text class="device" x="24" y="59">iPhone 17 Pro</text>
+    <text class="value" x="22" y="122">85%</text>
+    <text class="cap" x="24" y="143">of tasks passed</text>
+    <text class="lv" x="24" y="170">L1</text>
+    <path class="track" d="M52 162 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <path class="fill" fill="#2a78d6" d="M52 162 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <text class="pct" x="256" y="170">100%</text>
+    <text class="lv" x="24" y="192">L2</text>
+    <path class="track" d="M52 184 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <path class="fill" fill="#2a78d6" d="M52 184 h133.1 a4.0 4.0 0 0 1 0 8 h-133.1 z"/>
+    <text class="pct" x="256" y="192">85%</text>
+    <text class="lv" x="24" y="214">L3</text>
+    <path class="track" d="M52 206 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <path class="fill" fill="#2a78d6" d="M52 206 h117.5 a4.0 4.0 0 0 1 0 8 h-117.5 z"/>
+    <text class="pct" x="256" y="214">75%</text>
+  </g>
+  <g transform="translate(300 0)">
+    <rect class="tile" width="280" height="236" rx="20"/>
+    <circle cx="29" cy="33" r="4.5" fill="#d55181"/>
+    <text class="model" x="42" y="38">MAI-Gym-9B</text>
+    <text class="device" x="24" y="59">iPad Air 13-inch (M4)</text>
+    <text class="value" x="22" y="122">76%</text>
+    <text class="cap" x="24" y="143">of tasks passed</text>
+    <text class="lv" x="24" y="170">L1</text>
+    <path class="track" d="M52 162 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <path class="fill" fill="#d55181" d="M52 162 h122.0 a4.0 4.0 0 0 1 0 8 h-122.0 z"/>
+    <text class="pct" x="256" y="170">78%</text>
+    <text class="lv" x="24" y="192">L2</text>
+    <path class="track" d="M52 184 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <path class="fill" fill="#d55181" d="M52 184 h124.2 a4.0 4.0 0 0 1 0 8 h-124.2 z"/>
+    <text class="pct" x="256" y="192">79%</text>
+    <text class="lv" x="24" y="214">L3</text>
+    <path class="track" d="M52 206 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <path class="fill" fill="#d55181" d="M52 206 h104.0 a4.0 4.0 0 0 1 0 8 h-104.0 z"/>
+    <text class="pct" x="256" y="214">67%</text>
+  </g>
+  <g transform="translate(600 0)">
+    <rect class="tile" width="280" height="236" rx="20"/>
+    <circle cx="29" cy="33" r="4.5" fill="#008300"/>
+    <text class="model" x="42" y="38">GUI-Owl-1.5-8B</text>
+    <text class="device" x="24" y="59">iPad Air 13-inch (M4)</text>
+    <text class="value" x="22" y="122">13%</text>
+    <text class="cap" x="24" y="143">of tasks passed</text>
+    <text class="lv" x="24" y="170">L1</text>
+    <path class="track" d="M52 162 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <path class="fill" fill="#008300" d="M52 162 h14.0 a4.0 4.0 0 0 1 0 8 h-14.0 z"/>
+    <text class="pct" x="256" y="170">11%</text>
+    <text class="lv" x="24" y="192">L2</text>
+    <path class="track" d="M52 184 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <path class="fill" fill="#008300" d="M52 184 h29.8 a4.0 4.0 0 0 1 0 8 h-29.8 z"/>
+    <text class="pct" x="256" y="192">21%</text>
+    <text class="lv" x="24" y="214">L3</text>
+    <path class="track" d="M52 206 h158.0 a4.0 4.0 0 0 1 0 8 h-158.0 z"/>
+    <text class="pct" x="256" y="214">0%</text>
+  </g>
+</svg>

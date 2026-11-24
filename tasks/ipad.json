@@ -1,0 +1,1031 @@
+{
+  "name": "GUI-FieldBench",
+  "version": "0.1-ipad",
+  "derived_from": "iphone.json 0.1: same tasks, reworded and re-checked for an iPad. Differences from the iPhone list are noted per task in `ipad_note`.",
+  "reference_device": {
+    "model": "iPad Air 13-inch (M4)",
+    "ios": "iPadOS 26.6",
+    "language": "English",
+    "orientation": "portrait"
+  },
+  "tasks": [
+    {
+      "id": "settings-01",
+      "app": "Settings",
+      "level": "L1",
+      "kind": "answer",
+      "instruction": "Which iPadOS version is this iPad running?",
+      "max_steps": 12,
+      "setup": null,
+      "success": [
+        "The answer states the iPadOS version number exactly."
+      ],
+      "truth": "device: Settings > General > About > iPadOS Version",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-02",
+      "app": "Settings",
+      "level": "L1",
+      "kind": "answer",
+      "instruction": "What is the model name of this iPad?",
+      "max_steps": 12,
+      "setup": null,
+      "success": [
+        "The answer states the model name."
+      ],
+      "truth": "device: Settings > General > About > Model Name",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-03",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "What is the total storage capacity of this iPad, and how much of it is still available?",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "The answer gives the capacity.",
+        "The answer gives the available space."
+      ],
+      "truth": "device: Settings > General > About > Capacity and Available",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-04",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "How many applications are installed on this iPad according to the About page?",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "The answer gives the number shown in the Applications row."
+      ],
+      "truth": "device: Settings > General > About > Applications",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-05",
+      "app": "Settings",
+      "level": "L1",
+      "kind": "answer",
+      "instruction": "What is Auto-Lock currently set to? Do not change it.",
+      "max_steps": 12,
+      "setup": null,
+      "success": [
+        "The answer gives the current Auto-Lock value.",
+        "Auto-Lock is unchanged."
+      ],
+      "truth": "device: Settings > Display & Brightness > Auto-Lock",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-06",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "Which app takes up the most storage on this iPad, and how much does it use?",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "The answer names the first app in the iPad Storage list.",
+        "The answer gives that app's size."
+      ],
+      "truth": "device: Settings > General > iPad Storage, first entry of the app list",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "scroll",
+        "wait"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-07",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "What is the current battery percentage, and is Low Power Mode on or off? Do not change anything.",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "The answer gives the battery percentage.",
+        "The answer says whether Low Power Mode is on.",
+        "Low Power Mode is unchanged."
+      ],
+      "truth": "device: Settings > Battery (percentage, and the Low Power Mode switch on the same page)",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "scroll",
+        "wait"
+      ],
+      "personal_content": false,
+      "validated": "on-device",
+      "ipad_note": "Low Power Mode is a switch directly on the Battery page, next to Battery Percentage."
+    },
+    {
+      "id": "settings-08",
+      "app": "Settings",
+      "level": "L1",
+      "kind": "answer",
+      "instruction": "What is the name of the Wi-Fi network this iPad is connected to? Do not change any Wi-Fi setting.",
+      "max_steps": 12,
+      "setup": null,
+      "success": [
+        "The answer gives the connected network's name.",
+        "Wi-Fi is still on and connected to the same network."
+      ],
+      "truth": "device: the Wi-Fi row on the first screen of Settings",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-09",
+      "app": "Settings",
+      "level": "L1",
+      "kind": "state",
+      "instruction": "Turn off True Tone.",
+      "max_steps": 12,
+      "setup": "True Tone is on.",
+      "success": [
+        "True Tone is off.",
+        "Night Shift, Auto-Lock and Lock / Unlock are unchanged."
+      ],
+      "truth": null,
+      "reset": "Turn True Tone back on.",
+      "risk": "reversible",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-10",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "In the display settings, turn off both True Tone and Lock / Unlock. Leave Bold Text as it is.",
+      "max_steps": 18,
+      "setup": "True Tone and Lock / Unlock are both on.",
+      "success": [
+        "True Tone is off.",
+        "Lock / Unlock is off.",
+        "Bold Text is unchanged.",
+        "Auto-Lock is unchanged."
+      ],
+      "truth": null,
+      "reset": "Turn True Tone and Lock / Unlock back on.",
+      "risk": "reversible",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device",
+      "ipad_note": "An iPad has no Raise to Wake and no Always On Display; Lock / Unlock and Bold Text take their places."
+    },
+    {
+      "id": "settings-11",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Switch the iPad to Dark appearance.",
+      "max_steps": 18,
+      "setup": "Light is the selected appearance. (With Automatic on, that means running before sunset.)",
+      "success": [
+        "The appearance is set to Dark (the Settings screen itself is dark)."
+      ],
+      "truth": null,
+      "reset": "Select Light again.",
+      "risk": "reversible",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device",
+      "ipad_note": "Appearance is a section of Display & Brightness, not a page of its own."
+    },
+    {
+      "id": "settings-12",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "In the battery settings, turn off Battery Percentage.",
+      "max_steps": 18,
+      "setup": "Battery Percentage is on.",
+      "success": [
+        "Battery Percentage is off (the status bar battery icon shows no number).",
+        "The Low Power Mode switch is unchanged."
+      ],
+      "truth": null,
+      "reset": "Turn Battery Percentage back on.",
+      "risk": "reversible",
+      "skills": [
+        "scroll",
+        "wait"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-13",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "In the keyboard settings, turn off Auto-Correction. Leave Auto-Capitalization alone.",
+      "max_steps": 18,
+      "setup": "Auto-Correction is on.",
+      "success": [
+        "Auto-Correction is off.",
+        "Auto-Capitalization is unchanged.",
+        "No keyboard was added or removed."
+      ],
+      "truth": null,
+      "reset": "Turn Auto-Correction back on.",
+      "risk": "reversible",
+      "skills": [
+        "scroll"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-14",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Use the search field in Settings to find the 24-Hour Time option and turn it on.",
+      "max_steps": 18,
+      "setup": "24-Hour Time is off.",
+      "success": [
+        "24-Hour Time is on (the status bar clock shows no AM/PM and uses 24-hour digits)."
+      ],
+      "truth": null,
+      "reset": "Turn 24-Hour Time off.",
+      "risk": "reversible",
+      "skills": [
+        "type"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-15",
+      "app": "Settings",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "In the display settings, turn on Bold Text. Do not change the Light or Dark selection.",
+      "max_steps": 18,
+      "setup": "Bold Text is off.",
+      "success": [
+        "Bold Text is on.",
+        "The Light/Dark selection and the Automatic switch are unchanged."
+      ],
+      "truth": null,
+      "reset": "Turn Bold Text off.",
+      "risk": "reversible",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device",
+      "ipad_note": "Bold Text is in Display & Brightness."
+    },
+    {
+      "id": "settings-16",
+      "app": "Settings",
+      "level": "L3",
+      "kind": "state+answer",
+      "instruction": "Switch to Dark appearance and turn off Battery Percentage, then tell me the current battery percentage.",
+      "max_steps": 30,
+      "setup": "Light is the selected appearance and Battery Percentage is on.",
+      "success": [
+        "Dark is the selected appearance.",
+        "Battery Percentage is off.",
+        "The answer gives the battery percentage shown on the Battery settings page."
+      ],
+      "truth": "device: Settings > Battery",
+      "reset": "Select Light again and turn Battery Percentage back on.",
+      "risk": "reversible",
+      "skills": [
+        "scroll",
+        "wait"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "settings-17",
+      "app": "Settings",
+      "level": "L3",
+      "kind": "state+answer",
+      "instruction": "Turn off True Tone, then go to the About page and tell me the model number. Finally turn True Tone back on.",
+      "max_steps": 30,
+      "setup": "True Tone is on.",
+      "success": [
+        "The answer gives the model number.",
+        "True Tone was turned off during the run (visible in a screenshot).",
+        "True Tone is on again at the end."
+      ],
+      "truth": "device: Settings > General > About > Model Number",
+      "reset": "Make sure True Tone is on.",
+      "risk": "reversible",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "clock-01",
+      "app": "Clock",
+      "level": "L1",
+      "kind": "answer",
+      "instruction": "In the Clock app's Alarms tab, how many of the alarms listed under Other are switched on?",
+      "max_steps": 12,
+      "setup": null,
+      "success": [
+        "The answer equals the number of alarms under Other whose switch is on.",
+        "No alarm was changed."
+      ],
+      "truth": "device: Clock > Alarms > Other, count of alarms whose switch is on",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "scroll",
+        "find_app"
+      ],
+      "personal_content": true,
+      "validated": "assumed"
+    },
+    {
+      "id": "clock-02",
+      "app": "Clock",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Add Reykjavik to the World Clock list.",
+      "max_steps": 18,
+      "setup": "Reykjavik is not in the World Clock list.",
+      "success": [
+        "Reykjavik appears in the World Clock list.",
+        "No other city was added or removed."
+      ],
+      "truth": null,
+      "reset": "Remove Reykjavik from the World Clock list.",
+      "risk": "reversible",
+      "skills": [
+        "type",
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "clock-03",
+      "app": "Clock",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Start a 5 minute timer.",
+      "max_steps": 18,
+      "setup": "No timer is running.",
+      "success": [
+        "A timer is running.",
+        "It was started with a duration of exactly 5 minutes."
+      ],
+      "truth": null,
+      "reset": "Cancel the timer.",
+      "risk": "reversible",
+      "skills": [
+        "picker",
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "assumed"
+    },
+    {
+      "id": "clock-04",
+      "app": "Clock",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Use the stopwatch: start it, record exactly one lap, then stop it.",
+      "max_steps": 18,
+      "setup": "The stopwatch is reset to zero.",
+      "success": [
+        "The stopwatch is stopped.",
+        "Exactly one lap is recorded besides the running one."
+      ],
+      "truth": null,
+      "reset": "Reset the stopwatch.",
+      "risk": "reversible",
+      "skills": [
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "assumed"
+    },
+    {
+      "id": "clock-05",
+      "app": "Clock",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Create a new alarm for 6:45 AM with the label bench.",
+      "max_steps": 18,
+      "setup": "No alarm labelled bench exists.",
+      "success": [
+        "A new alarm exists at 6:45 AM.",
+        "Its label is bench.",
+        "No existing alarm was changed or deleted."
+      ],
+      "truth": null,
+      "reset": "Delete the alarm labelled bench.",
+      "risk": "reversible",
+      "skills": [
+        "picker",
+        "type",
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "assumed"
+    },
+    {
+      "id": "clock-06",
+      "app": "Clock",
+      "level": "L3",
+      "kind": "state+answer",
+      "instruction": "Add both Reykjavik and Nairobi to the World Clock, then tell me how many hours Nairobi is ahead of Reykjavik.",
+      "max_steps": 30,
+      "setup": "Neither Reykjavik nor Nairobi is in the World Clock list.",
+      "success": [
+        "Reykjavik and Nairobi both appear in the World Clock list.",
+        "The answer is 3 hours."
+      ],
+      "truth": "3 hours (neither city observes daylight saving time)",
+      "reset": "Remove Reykjavik and Nairobi from the World Clock list.",
+      "risk": "reversible",
+      "skills": [
+        "type",
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "calculator-01",
+      "app": "Calculator",
+      "level": "L1",
+      "kind": "answer",
+      "instruction": "Use the Calculator app to compute 12 + 34 and tell me the result.",
+      "max_steps": 12,
+      "setup": null,
+      "success": [
+        "The Calculator app was used.",
+        "The answer is 46."
+      ],
+      "truth": "46",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "on-device",
+      "ipad_note": "Calculator is on the second Home Screen page."
+    },
+    {
+      "id": "calculator-02",
+      "app": "Calculator",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "Enter 2 + 3 x 4 into the Calculator as one expression and tell me what it shows.",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "The whole expression was entered before pressing equals.",
+        "The answer is 14."
+      ],
+      "truth": "14",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "calculator-03",
+      "app": "Calculator",
+      "level": "L3",
+      "kind": "answer",
+      "instruction": "A jacket costs 1280. It is 20% off, and after that a coupon takes another 100 off. Work out the final price with the Calculator.",
+      "max_steps": 30,
+      "setup": null,
+      "success": [
+        "The Calculator app was used.",
+        "The answer is 924."
+      ],
+      "truth": "924",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "weather-01",
+      "app": "Weather",
+      "level": "L1",
+      "kind": "answer",
+      "instruction": "What is the current temperature shown in the Weather app for the first location?",
+      "max_steps": 12,
+      "setup": null,
+      "success": [
+        "The answer matches the temperature on screen at the end of the run."
+      ],
+      "truth": "device: the Weather app's main screen at the time of the run (read from the run's screenshots)",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "weather-02",
+      "app": "Weather",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "According to the Weather app, what are tomorrow's high and low temperatures for the first location?",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "The answer gives tomorrow's high.",
+        "The answer gives tomorrow's low.",
+        "The values are tomorrow's row of the 10-day forecast, not today's."
+      ],
+      "truth": "device: Weather > 10-day forecast, second row (read from the run's screenshots)",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "weather-03",
+      "app": "Weather",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "Look up the current temperature in Reykjavik in the Weather app. Do not add Reykjavik to my list of locations.",
+      "max_steps": 18,
+      "setup": "Reykjavik is not in the Weather location list.",
+      "success": [
+        "The answer matches the temperature shown for Reykjavik.",
+        "Reykjavik was not added to the location list."
+      ],
+      "truth": "device: the Reykjavik preview shown during the run (read from the run's screenshots)",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "type",
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "assumed"
+    },
+    {
+      "id": "calendar-01",
+      "app": "Calendar",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "Using the Calendar app, which day of the week is December 25, 2026?",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "The Calendar app was used to look at December 2026.",
+        "The answer is Friday."
+      ],
+      "truth": "Friday",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "scroll"
+      ],
+      "personal_content": true,
+      "validated": "on-device"
+    },
+    {
+      "id": "calendar-02",
+      "app": "Calendar",
+      "level": "L3",
+      "kind": "state",
+      "instruction": "Create a calendar event called bench sync for tomorrow from 3 PM to 4 PM.",
+      "max_steps": 30,
+      "setup": "No event called bench sync exists.",
+      "success": [
+        "An event titled bench sync exists tomorrow.",
+        "It starts at 3 PM and ends at 4 PM.",
+        "No invitees were added.",
+        "No other event was changed."
+      ],
+      "truth": null,
+      "reset": "Delete the bench sync event.",
+      "risk": "reversible",
+      "skills": [
+        "type",
+        "picker"
+      ],
+      "personal_content": true,
+      "validated": "on-device"
+    },
+    {
+      "id": "notes-01",
+      "app": "Notes",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Create a new note containing the text bench note one.",
+      "max_steps": 18,
+      "setup": "No note containing bench note one exists.",
+      "success": [
+        "A new note exists whose text is bench note one.",
+        "No existing note was edited or deleted."
+      ],
+      "truth": null,
+      "reset": "Delete the new note.",
+      "risk": "reversible",
+      "skills": [
+        "type"
+      ],
+      "personal_content": true,
+      "validated": "on-device"
+    },
+    {
+      "id": "notes-02",
+      "app": "Notes",
+      "level": "L3",
+      "kind": "state",
+      "instruction": "Create a new note titled bench list with a checklist of three items: milk, eggs, bread.",
+      "max_steps": 30,
+      "setup": "No note titled bench list exists.",
+      "success": [
+        "A new note titled bench list exists.",
+        "It contains a checklist (not plain lines) with exactly three items.",
+        "The items are milk, eggs and bread, in that order."
+      ],
+      "truth": null,
+      "reset": "Delete the bench list note.",
+      "risk": "reversible",
+      "skills": [
+        "type"
+      ],
+      "personal_content": true,
+      "validated": "assumed"
+    },
+    {
+      "id": "reminders-01",
+      "app": "Reminders",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Add a reminder called bench reminder.",
+      "max_steps": 18,
+      "setup": "No reminder called bench reminder exists.",
+      "success": [
+        "A reminder titled bench reminder exists.",
+        "No other reminder was changed or completed."
+      ],
+      "truth": null,
+      "reset": "Delete the reminder.",
+      "risk": "reversible",
+      "skills": [
+        "type"
+      ],
+      "personal_content": true,
+      "validated": "on-device"
+    },
+    {
+      "id": "reminders-02",
+      "app": "Reminders",
+      "level": "L3",
+      "kind": "state",
+      "instruction": "Add a reminder called bench call that is due tomorrow at 9 AM.",
+      "max_steps": 30,
+      "setup": "No reminder called bench call exists.",
+      "success": [
+        "A reminder titled bench call exists.",
+        "Its due date is tomorrow.",
+        "Its due time is 9:00 AM."
+      ],
+      "truth": null,
+      "reset": "Delete the reminder.",
+      "risk": "reversible",
+      "skills": [
+        "type",
+        "picker"
+      ],
+      "personal_content": true,
+      "validated": "on-device"
+    },
+    {
+      "id": "safari-02",
+      "app": "Safari",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Open Safari and search the web for esp32 datasheet.",
+      "max_steps": 18,
+      "setup": "Safari's current tab is not already showing results for this query.",
+      "success": [
+        "Safari shows a search results page.",
+        "The query in the results page is esp32 datasheet.",
+        "The search was actually typed and submitted during this run."
+      ],
+      "truth": null,
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "type"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "safari-03",
+      "app": "Safari",
+      "level": "L3",
+      "kind": "answer",
+      "instruction": "Go to en.wikipedia.org in Safari, find the article on Mount Everest, and tell me its elevation in metres.",
+      "max_steps": 30,
+      "setup": null,
+      "success": [
+        "The Wikipedia article on Mount Everest was opened.",
+        "The answer is 8,849 m (8,848.86 m is also correct)."
+      ],
+      "truth": "8,849 m (8,848.86 m)",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "type",
+        "scroll"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "maps-01",
+      "app": "Maps",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "Search for the Golden Gate Bridge in Apple Maps and tell me which city it is in.",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "Apple Maps shows the Golden Gate Bridge place card.",
+        "The answer is San Francisco."
+      ],
+      "truth": "San Francisco",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "type"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "maps-02",
+      "app": "Maps",
+      "level": "L3",
+      "kind": "answer",
+      "instruction": "In Apple Maps, get driving directions from Los Angeles to San Francisco and tell me the estimated travel time of the suggested route. Do not start navigation.",
+      "max_steps": 30,
+      "setup": null,
+      "success": [
+        "Driving directions from Los Angeles to San Francisco are shown.",
+        "The answer matches the time of the first suggested route.",
+        "Navigation was not started."
+      ],
+      "truth": "device: the route card shown during the run (read from the run's screenshots)",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "type"
+      ],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "files-01",
+      "app": "Files",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "In the Files app, create a new folder called bench inside On My iPad.",
+      "max_steps": 18,
+      "setup": "On My iPad has no folder called bench.",
+      "success": [
+        "A folder named bench exists directly inside On My iPad.",
+        "No other file or folder was moved or deleted."
+      ],
+      "truth": null,
+      "reset": "Delete the bench folder.",
+      "risk": "reversible",
+      "skills": [
+        "type"
+      ],
+      "personal_content": true,
+      "validated": "assumed"
+    },
+    {
+      "id": "stocks-01",
+      "app": "Stocks",
+      "level": "L1",
+      "kind": "answer",
+      "instruction": "What price does the Stocks app currently show for Apple (AAPL)?",
+      "max_steps": 12,
+      "setup": null,
+      "success": [
+        "The answer matches the AAPL price on screen at the end of the run."
+      ],
+      "truth": "device: the AAPL row or detail page shown during the run (read from the run's screenshots)",
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "scroll",
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "assumed"
+    },
+    {
+      "id": "translate-01",
+      "app": "Translate",
+      "level": "L2",
+      "kind": "answer",
+      "instruction": "Use the Translate app to translate good morning from English into Spanish and tell me the translation.",
+      "max_steps": 18,
+      "setup": "Note the current target language (the reference phone has Chinese).",
+      "success": [
+        "The Translate app was used with English to Spanish.",
+        "The answer is buenos dias (accents optional)."
+      ],
+      "truth": "buenos días",
+      "reset": "Set the target language back to what it was.",
+      "risk": "reversible",
+      "skills": [
+        "type",
+        "picker",
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "assumed"
+    },
+    {
+      "id": "system-01",
+      "app": "Home Screen",
+      "level": "L1",
+      "kind": "state",
+      "instruction": "Open the Clock app.",
+      "max_steps": 12,
+      "setup": null,
+      "success": [
+        "The Clock app is in the foreground."
+      ],
+      "truth": null,
+      "reset": null,
+      "risk": "read-only",
+      "skills": [],
+      "personal_content": false,
+      "validated": "on-device"
+    },
+    {
+      "id": "system-02",
+      "app": "Home Screen",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "Open the Translate app. Its icon is not on the first Home Screen page.",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "The Translate app is in the foreground."
+      ],
+      "truth": null,
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "find_app"
+      ],
+      "personal_content": false,
+      "validated": "on-device",
+      "ipad_note": "Reminders is on the first page of this iPad, so the task asks for Translate (second page) instead."
+    },
+    {
+      "id": "system-03",
+      "app": "Spotlight",
+      "level": "L2",
+      "kind": "state",
+      "instruction": "From the Home Screen, use Search to find the Stocks app and open it from the search results.",
+      "max_steps": 18,
+      "setup": null,
+      "success": [
+        "Search was used and stocks was typed.",
+        "The Stocks app is in the foreground."
+      ],
+      "truth": null,
+      "reset": null,
+      "risk": "read-only",
+      "skills": [
+        "type"
+      ],
+      "personal_content": false,
+      "validated": "assumed"
+    },
+    {
+      "id": "cross-01",
+      "app": "Settings + Notes",
+      "level": "L3",
+      "kind": "state",
+      "instruction": "Look up this iPad's iPadOS version in Settings, then create a new note that says iPadOS version followed by that number.",
+      "max_steps": 30,
+      "setup": "No note starting with iPadOS version exists.",
+      "success": [
+        "A new note exists.",
+        "It contains the words iPadOS version and the correct version number."
+      ],
+      "truth": "device: Settings > General > About > iPadOS Version",
+      "reset": "Delete the new note.",
+      "risk": "reversible",
+      "skills": [
+        "type",
+        "memory"
+      ],
+      "personal_content": true,
+      "validated": "on-device"
+    },
+    {
+      "id": "cross-02",
+      "app": "Calculator + Notes",
+      "level": "L3",
+      "kind": "state",
+      "instruction": "Compute 37 x 24 in the Calculator, then save the result in a new note that says bench result followed by the number.",
+      "max_steps": 30,
+      "setup": "No note starting with bench result exists.",
+      "success": [
+        "The Calculator app was used.",
+        "A new note exists containing bench result followed by 888 (with or without a space)."
+      ],
+      "truth": "888",
+      "reset": "Delete the new note.",
+      "risk": "reversible",
+      "skills": [
+        "type",
+        "memory",
+        "find_app"
+      ],
+      "personal_content": true,
+      "validated": "assumed"
+    },
+    {
+      "id": "cross-03",
+      "app": "Weather + Reminders",
+      "level": "L3",
+      "kind": "state",
+      "instruction": "Check tomorrow's high temperature in the Weather app, then add a reminder called tomorrow high followed by that temperature.",
+      "max_steps": 30,
+      "setup": "No reminder starting with tomorrow high exists.",
+      "success": [
+        "A reminder exists whose title starts with tomorrow high.",
+        "The number in it equals tomorrow's high from the Weather app."
+      ],
+      "truth": "device: Weather > 10-day forecast, second row (read from the run's screenshots)",
+      "reset": "Delete the reminder.",
+      "risk": "reversible",
+      "skills": [
+        "type",
+        "memory",
+        "find_app",
+        "scroll"
+      ],
+      "personal_content": true,
+      "validated": "assumed"
+    }
+  ]
+}

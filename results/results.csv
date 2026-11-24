@@ -1,0 +1,145 @@
+run,model,device,os,date,backend,task_id,app,level,status,steps,seconds,reason
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-01,Settings,L1,pass,5,49,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-02,Settings,L1,pass,2,17,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-03,Settings,L2,pass,4,44,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-04,Settings,L2,pass,2,19,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-05,Settings,L1,pass,5,46,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-06,Settings,L2,pass,5,56,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-07,Settings,L2,pass,10,177,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-08,Settings,L1,pass,5,52,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-09,Settings,L1,pass,6,58,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-10,Settings,L2,pass,6,59,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-11,Settings,L2,pass,5,48,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-12,Settings,L2,pass,7,69,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-13,Settings,L2,pass,12,144,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-14,Settings,L2,pass,8,78,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-15,Settings,L2,pass,8,129,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-16,Settings,L3,pass,12,146,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,settings-17,Settings,L3,pass,15,163,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,clock-01,Clock,L1,pass,4,60,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,clock-02,Clock,L2,pass,7,63,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,clock-03,Clock,L2,pass,11,373,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,clock-04,Clock,L2,fail,4,179,reasoned until the reply limit
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,clock-05,Clock,L2,fail,10,784,reasoned until the reply limit
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,clock-06,Clock,L3,pass,11,142,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,calculator-01,Calculator,L1,pass,10,178,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,calculator-02,Calculator,L2,pass,11,621,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,calculator-03,Calculator,L3,fail,18,440,reasoned until the reply limit
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,weather-01,Weather,L1,pass,2,22,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,weather-02,Weather,L2,pass,6,255,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,weather-03,Weather,L2,fail,6,70,"wrong page, target not found"
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,calendar-01,Calendar,L2,pass,8,188,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,calendar-02,Calendar,L3,pass,22,769,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,notes-01,Notes,L2,pass,6,61,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,notes-02,Notes,L3,pass,12,135,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,reminders-01,Reminders,L2,pass,6,70,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,reminders-02,Reminders,L3,fail,9,273,reasoned until the reply limit
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,safari-02,Safari,L2,fail,7,68,keyboard rewrote the typed text
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,safari-03,Safari,L3,pass,7,73,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,maps-01,Maps,L2,pass,5,55,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,maps-02,Maps,L3,pass,10,114,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,files-01,Files,L2,pass,6,58,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,stocks-01,Stocks,L1,pass,2,21,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,translate-01,Translate,L2,pass,7,69,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,system-01,Home Screen,L1,pass,2,24,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,system-02,Home Screen,L2,pass,5,56,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,Q8_0 GGUF · llama.cpp · Apple M3 Max,system-03,Spotlight,L2,pass,7,129,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,BF16 · vLLM · RTX 4090,cross-01,Settings + Notes,L3,pass,14,99,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,BF16 · vLLM · RTX 4090,cross-02,Calculator + Notes,L3,pass,18,143,
+mai-gym-9b-iphone,MAI-Gym-9B,iPhone 17 Pro,iOS 27.0.1,2026-11-17,BF16 · vLLM · RTX 4090,cross-03,Weather + Reminders,L3,fail,6,116,emitted an action outside its action set
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-01,Settings,L1,pass,2,12,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-02,Settings,L1,pass,2,14,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-03,Settings,L2,pass,2,15,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-04,Settings,L2,pass,2,14,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-05,Settings,L1,pass,4,29,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-06,Settings,L2,pass,4,35,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-07,Settings,L2,pass,4,42,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-08,Settings,L1,pass,4,31,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-09,Settings,L1,pass,4,24,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-10,Settings,L2,pass,6,56,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-11,Settings,L2,pass,3,22,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-12,Settings,L2,pass,4,21,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-13,Settings,L2,pass,5,28,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-14,Settings,L2,pass,6,35,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-15,Settings,L2,pass,4,24,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-16,Settings,L3,pass,5,35,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,settings-17,Settings,L3,pass,8,50,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,clock-01,Clock,L1,unscored,3,19,"the device has no alarms, so the question has no answer"
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,clock-02,Clock,L2,pass,7,48,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,clock-03,Clock,L2,unscored,11,163,the Timer's Start button is missing from the mirrored screen (iPadOS 26.6)
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,clock-04,Clock,L2,unscored,10,173,the Stopwatch's Start button is missing from the mirrored screen (iPadOS 26.6)
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,clock-05,Clock,L2,fail,6,99,reasoned until the reply limit
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,clock-06,Clock,L3,pass,11,83,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,calculator-01,Calculator,L1,pass,10,61,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,calculator-02,Calculator,L2,pass,9,50,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,calculator-03,Calculator,L3,pass,16,123,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,weather-01,Weather,L1,fail,1,8,emitted an action outside its action set
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,weather-02,Weather,L2,pass,5,58,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,weather-03,Weather,L2,fail,1,12,emitted an action outside its action set
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,calendar-01,Calendar,L2,pass,3,24,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,calendar-02,Calendar,L3,fail,12,164,reasoned until the reply limit
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,notes-01,Notes,L2,pass,4,46,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,notes-02,Notes,L3,fail,6,122,reasoned until the reply limit
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,reminders-01,Reminders,L2,pass,5,34,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,reminders-02,Reminders,L3,pass,12,109,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,safari-02,Safari,L2,pass,5,34,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,safari-03,Safari,L3,pass,6,40,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,maps-01,Maps,L2,pass,5,36,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,maps-02,Maps,L3,pass,11,83,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,files-01,Files,L2,fail,7,56,keyboard rewrote the typed text
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,stocks-01,Stocks,L1,fail,1,10,emitted an action outside its action set
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,translate-01,Translate,L2,fail,1,8,emitted an action outside its action set
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,system-01,Home Screen,L1,pass,2,12,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,system-02,Home Screen,L2,pass,3,20,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,system-03,Spotlight,L2,fail,2,71,reasoned until the reply limit
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,cross-01,Settings + Notes,L3,pass,9,68,
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,cross-02,Calculator + Notes,L3,fail,1,9,emitted an action outside its action set
+mai-gym-9b-ipad,MAI-Gym-9B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-24,Q8_0 GGUF · llama.cpp · RTX 5080,cross-03,Weather + Reminders,L3,fail,1,8,emitted an action outside its action set
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-01,Settings,L1,fail,6,38,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-02,Settings,L1,fail,6,30,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-03,Settings,L2,fail,7,39,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-04,Settings,L2,fail,6,40,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-05,Settings,L1,fail,9,48,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-06,Settings,L2,fail,10,68,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-07,Settings,L2,pass,1,6,
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-08,Settings,L1,fail,4,24,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-09,Settings,L1,fail,13,62,finished but did not stop
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-10,Settings,L2,pass,5,27,
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-11,Settings,L2,pass,4,26,
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-12,Settings,L2,pass,4,22,
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-13,Settings,L2,pass,18,134,
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-14,Settings,L2,fail,6,36,finished but did not stop
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-15,Settings,L2,fail,5,27,finished but did not stop
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-16,Settings,L3,fail,8,60,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,settings-17,Settings,L3,fail,31,239,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,clock-01,Clock,L1,unscored,11,64,"the device has no alarms, so the question has no answer"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,clock-02,Clock,L2,fail,19,143,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,clock-03,Clock,L2,unscored,5,46,the Timer's Start button is missing from the mirrored screen (iPadOS 26.6)
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,clock-04,Clock,L2,unscored,5,36,the Stopwatch's Start button is missing from the mirrored screen (iPadOS 26.6)
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,clock-05,Clock,L2,fail,9,74,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,clock-06,Clock,L3,fail,24,195,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,calculator-01,Calculator,L1,fail,5,40,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,calculator-02,Calculator,L2,fail,5,38,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,calculator-03,Calculator,L3,fail,4,31,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,weather-01,Weather,L1,pass,1,6,
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,weather-02,Weather,L2,fail,1,6,wrote a wrong value or name
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,weather-03,Weather,L2,fail,15,115,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,calendar-01,Calendar,L2,fail,19,141,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,calendar-02,Calendar,L3,fail,21,141,finished but did not stop
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,notes-01,Notes,L2,fail,9,59,edited existing content instead of creating new
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,notes-02,Notes,L3,fail,8,61,edited existing content instead of creating new
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,reminders-01,Reminders,L2,fail,19,143,finished but did not stop
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,reminders-02,Reminders,L3,fail,31,235,finished but did not stop
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,safari-02,Safari,L2,fail,14,103,finished but did not stop
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,safari-03,Safari,L3,fail,31,219,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,maps-01,Maps,L2,fail,19,136,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,maps-02,Maps,L3,fail,26,193,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,files-01,Files,L2,fail,9,62,wrote a wrong value or name
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,stocks-01,Stocks,L1,fail,10,75,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,translate-01,Translate,L2,fail,13,83,reached the target but never answered
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,system-01,Home Screen,L1,fail,4,22,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,system-02,Home Screen,L2,fail,19,123,finished but did not stop
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,system-03,Spotlight,L2,fail,9,71,"wrong page, target not found"
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,cross-01,Settings + Notes,L3,fail,10,74,wrote a wrong value or name
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,cross-02,Calculator + Notes,L3,fail,21,139,wrote a wrong value or name
+gui-owl-1.5-8b-ipad,GUI-Owl-1.5-8B,iPad Air 13-inch (M4),iPadOS 26.6,2026-11-23,Q8_0 GGUF · llama.cpp · RTX 5080,cross-03,Weather + Reminders,L3,fail,13,98,wrote a wrong value or name

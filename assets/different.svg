@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 196" role="img" aria-labelledby="t">
+  <title id="t">Real devices instead of a simulator. Pixels in, HID out instead of a UI tree or debug bridge. Local small models instead of hosted frontier models.</title>
+  <!-- The project's render language (assets/site.css on gh-pages): opaque #f5f5f7 cards, so the graphic reads the same
+       on GitHub's white and near-black pages; system fonts, because an SVG shown as an image cannot load web fonts. -->
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+    .card { fill: #f5f5f7; }
+    .ico { fill: none; stroke: #1d1d1f; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+    .was { font-size: 13px; fill: #86868b; text-decoration: line-through; }
+    .now { font-size: 24px; font-weight: 700; fill: #1d1d1f; letter-spacing: -.6px; }
+    .spec { font-size: 13.5px; fill: #6e6e73; }
+  </style>
+
+  <rect class="card" width="280" height="196" rx="20"/>
+  <g class="ico" transform="translate(22 24)"><rect x="9" y="3" width="14" height="26" rx="4.5"/><path d="M14 7.5h4"/></g>
+  <text class="was" x="28" y="94">Simulator, rebuilt apps</text>
+  <text class="now" x="28" y="126">Real devices</text>
+  <text class="spec" x="28" y="158">Apple's own apps, live data</text>
+
+  <rect class="card" x="300" width="280" height="196" rx="20"/>
+  <g class="ico" transform="translate(322 24)"><path d="M9 4v20l5.5-5 3.5 8 3-1.4-3.4-7.6H25z"/></g>
+  <text class="was" x="328" y="94">UI tree, debug bridge</text>
+  <text class="now" x="328" y="126">Pixels in, HID out</text>
+  <text class="spec" x="328" y="158">AirPlay → ESP32-S3 → USB HID</text>
+
+  <rect class="card" x="600" width="280" height="196" rx="20"/>
+  <g class="ico" transform="translate(622 24)"><rect x="9" y="9" width="14" height="14" rx="2.5"/><path d="M13 5v4M19 5v4M13 23v4M19 23v4M5 13h4M5 19h4M23 13h4M23 19h4"/></g>
+  <text class="was" x="628" y="94">Hosted frontier models</text>
+  <text class="now" x="628" y="126">Local small models</text>
+  <text class="spec" x="628" y="158">serve open-weights VLM</text>
+  <text class="spec" x="628" y="176">on a single GPU</text>
+</svg>
